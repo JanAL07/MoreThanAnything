@@ -1,0 +1,17 @@
+body {
+            
+}
+div {
+    border: 5 px solid black;
+    text-align: center;
+    background-color: rgb(245, 255, 245);
+    width: 800px;
+    padding: 20px;
+    margin: auto;
+}
+
+#MoreThanAnything {
+    float: right;
+    border: 4px solid black;
+
+}
